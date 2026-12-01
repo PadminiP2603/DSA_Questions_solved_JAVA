@@ -10,3 +10,19 @@ Subarray Sum Equals K
 Best Time to Buy and Sell Stock
 Valid Anagram
 Group Anagrams
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0015-3sum](https://github.com/PadminiP2603/DSA_Questions_solved_JAVA/tree/master/0015-3sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/PadminiP2603/DSA_Questions_solved_JAVA/tree/master/0015-3sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/PadminiP2603/DSA_Questions_solved_JAVA/tree/master/0015-3sum) |
+<!---LeetCode Topics End-->
