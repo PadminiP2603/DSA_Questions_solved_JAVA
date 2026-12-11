@@ -17,10 +17,12 @@ Group Anagrams
 |  |
 | ------- |
 | [0015-3sum](https://github.com/PadminiP2603/DSA_Questions_solved_JAVA/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/PadminiP2603/DSA_Questions_solved_JAVA/tree/master/0031-next-permutation) |
 ## Two Pointers
 |  |
 | ------- |
 | [0015-3sum](https://github.com/PadminiP2603/DSA_Questions_solved_JAVA/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/PadminiP2603/DSA_Questions_solved_JAVA/tree/master/0031-next-permutation) |
 ## Sorting
 |  |
 | ------- |
